@@ -1,5 +1,4 @@
-/* Noor ul Huda — Personal Portfolio
-   Edit the colors below to personalize the website. */
+/* Student Portfolio Stylesheet */
 :root {
   --ink: #24212b;
   --muted: #77727f;
@@ -62,7 +61,6 @@ h2 { font-size: clamp(2.25rem, 4vw, 3.35rem); margin-bottom: 34px; }
 .timeline-content h3, .skill-card h3, .project-card h3, .workshop-entry h3 { font-size: 1.12rem; margin-bottom: 5px; }
 .timeline-content p, .project-card p, .skill-card p, .workshop-entry p { color: var(--muted); font-size: .88rem; }
 .timeline-content .muted { color: var(--accent); font-size: .77rem; margin-bottom: 9px; }
-.edit-note { color: #928993; font-size: .75rem; font-style: italic; margin-top: 22px; }
 .skills-section { background: #f3eeeb; }
 .skill-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 15px; }
 .skill-card { min-height: 225px; padding: 25px 21px; background: white; border: 1px solid #eee6e4; transition: transform .2s, box-shadow .2s; }
@@ -79,7 +77,6 @@ h2 { font-size: clamp(2.25rem, 4vw, 3.35rem); margin-bottom: 34px; }
 .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; }
 .tags span { background: #f6edef; color: #805366; border-radius: 20px; padding: 5px 9px; font-size: .62rem; }
 .status { color: #8c858e; font-size: .68rem; margin-top: 18px; }
-.project-card-muted { background: #f7f3f1; border-style: dashed; }
 .workshops-section { background: #f3eeeb; }
 .workshop-entry { display: flex; gap: 18px; padding: 8px 0 22px; }
 .workshop-dot { flex: 0 0 10px; width: 10px; height: 10px; margin-top: 9px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 5px var(--rose); }
@@ -91,7 +88,6 @@ h2 { font-size: clamp(2.25rem, 4vw, 3.35rem); margin-bottom: 34px; }
 .contact-links { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; margin-top: 28px; }
 .contact-links a { color: #f0cbd7; border-bottom: 1px solid #795e6b; padding-bottom: 5px; }
 .contact-links a span { margin-left: 15px; }
-.contact-placeholder { color: #a99da8; font-size: .78rem; }
 .footer-note { border-top: 1px solid #4b424b; color: #a99da8; margin-top: 80px; padding-top: 22px; font-size: .72rem; }
 @media (max-width: 850px) {
   .nav-links { gap: 14px; font-size: .75rem; }
